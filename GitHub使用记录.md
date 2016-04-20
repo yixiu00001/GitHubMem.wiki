@@ -1,6 +1,8 @@
 
-1.创建分支</br>
-git checkout -b mybranch1</br> 
+1.创建分支  
+
+git checkout -b mybranch1  
+ 
 2.添加文件</br>
 git add README.md</br>
 3.提交修改

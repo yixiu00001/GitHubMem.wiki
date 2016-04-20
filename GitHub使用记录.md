@@ -3,7 +3,7 @@
 
 git checkout -b mybranch1  
  2.添加文件  
-git add README.md</br>
+git add README.md</br>  
 3.提交修改  
 git commint -m "update readme"   
 4.提交到仓库  
